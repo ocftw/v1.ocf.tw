@@ -1,6 +1,16 @@
 #content img {
-  max-width: 100%;
+  display: block;
+  width: auto;
+  max-width: min(100%, calc(100vw - 2rem), 680px);
   height: auto;
+  margin: 1.5rem auto;
+}
+
+@media only screen and (max-width: 767px) {
+  #content img {
+    margin-right: 0;
+    margin-left: 0;
+  }
 }
 
 #keyvisual_inner {
