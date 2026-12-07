@@ -3,13 +3,15 @@ layout: global
 ---
 
 <main id="about">
-  {% assign default_story_image = "/story/epaper/2026/202604news/weekly-0417/images/image1.png" %}
-  {% if page.url == "/story/menu/articles/" %}
-    {% assign kv_image = page.og_image | default: "/assets/images/about_KV.png" %}
-  {% else %}
-    {% assign kv_image = default_story_image %}
-  {% endif %}
-  {% include _shared/kv.html title=page.og_title description=page.og_description image=kv_image %}
+  {% unless page.feature_story %}
+    {% assign default_story_image = "/story/epaper/2026/202604news/weekly-0417/images/image1.png" %}
+    {% if page.url == "/story/menu/articles/" %}
+      {% assign kv_image = page.og_image | default: "/assets/images/about_KV.png" %}
+    {% else %}
+      {% assign kv_image = default_story_image %}
+    {% endif %}
+    {% include _shared/kv.html title=page.og_title description=page.og_description image=kv_image %}
+  {% endunless %}
 
   {% assign page_story_key = page.url | remove: '/story/' | remove: '/' %}
   {% assign story_item = nil %}
@@ -38,24 +40,44 @@ layout: global
     {% endif %}
   {% endfor %}
 
+  {% capture toc_links %}
+    {% for toc_id in toc_ids %}
+      {% assign index = forloop.index0 %}
+      <a href="#{{ toc_id }}" class="item">{{ toc_titles[index] }}</a>
+    {% endfor %}
+  {% endcapture %}
+
   <hr class="ui hidden divider" />
 
   <div class="stripe ui container">
     <div class="ui two column stackable grid">
 
       {% unless page.toc == false %}
-      <div class="four wide column">
+      <div class="four wide column{% if page.feature_story %} story-feature-toc-column{% endif %}">
         <nav class="ui secondary vertical fluid text menu" id="table-of-contents">
           <div class="header item">目次</div>
-          {% for toc_id in toc_ids %}
-            {% assign index = forloop.index0 %}
-            <a href="#{{ toc_id }}" class="item">{{ toc_titles[index] }}</a>
-          {% endfor %}
+          {{ toc_links }}
         </nav>
       </div>
       {% endunless %}
 
       <div class="{% if page.toc == false %}sixteen{% else %}twelve{% endif %} wide column" id="content">
+        {% if page.feature_story %}
+        <header class="story-title">
+          <h1>
+            {{ page.story_title | escape }}
+            <span>{{ page.story_subtitle | escape }}</span>
+          </h1>
+        </header>
+        {% unless page.toc == false %}
+        <details class="story-feature-mobile-toc">
+          <summary>目次</summary>
+          <nav class="ui secondary vertical fluid text menu" aria-label="文章目次">
+            {{ toc_links }}
+          </nav>
+        </details>
+        {% endunless %}
+        {% endif %}
         {% assign content_without_h1 = content | replace: '<h1', '<!-- <h1' | replace: '</h1>', '</h1> -->' %}
         {{ content_without_h1 }}
 

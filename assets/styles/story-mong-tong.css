@@ -1,0 +1,325 @@
+#content .story-title,
+.mong-tong-feature {
+  max-width: 860px;
+  margin-inline: auto;
+}
+
+#content .story-title h1 {
+  font-size: clamp(2.1rem, 4.3vw, 4.4rem);
+  line-height: 1.15;
+  margin: 0 0 1.3rem;
+}
+
+#content .story-title span {
+  display: block;
+  font-size: clamp(1.2rem, 2.5vw, 2rem);
+  line-height: 1.45;
+  margin-top: 0.45em;
+  color: #0f1293;
+}
+
+.story-feature-mobile-toc {
+  display: none;
+}
+
+.mong-tong-feature {
+  display: flow-root;
+  font-size: clamp(1.05rem, 1.45vw, 1.15rem);
+  line-height: 1.8;
+}
+
+.mong-tong-feature > p,
+.mong-tong-feature > blockquote {
+  max-width: 46rem;
+}
+
+.mong-tong-feature p {
+  font-size: inherit;
+  font-weight: 400;
+  line-height: inherit;
+}
+
+.mong-tong-feature a {
+  color: #38269b;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.mong-tong-feature .feature-lead {
+  font-size: clamp(1.15rem, 1.9vw, 1.35rem);
+  font-weight: 500;
+}
+
+.mong-tong-feature .feature-byline {
+  color: #565260;
+  font-size: 0.95rem;
+}
+
+.mong-tong-feature h2 {
+  clear: both;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  line-height: 1.4;
+  margin: 3rem 0 1rem;
+  padding-top: 0.65rem;
+  border-top: 2px solid #d7dcf0;
+  scroll-margin-top: 6rem;
+}
+
+.mong-tong-feature h3 {
+  font-size: 1.35rem;
+  line-height: 1.4;
+}
+
+.mong-tong-feature .feature-figure {
+  clear: both;
+  margin: 2rem 0;
+}
+
+#content .mong-tong-feature .feature-figure img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 4px;
+}
+
+.mong-tong-feature figcaption {
+  margin-top: 0.55rem;
+  color: #565260;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.mong-tong-feature .feature-figure--portrait {
+  max-width: 460px;
+  margin-inline: auto;
+}
+
+.mong-tong-feature .feature-gallery,
+.mong-tong-feature .feature-cards,
+.mong-tong-feature .feature-timeline ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.mong-tong-feature .feature-gallery {
+  clear: both;
+  align-items: start;
+  margin: 2rem 0;
+}
+
+.mong-tong-feature .feature-gallery figure {
+  margin: 0;
+}
+
+.mong-tong-feature .feature-aside,
+.mong-tong-feature .feature-timeline,
+.mong-tong-feature .feature-download {
+  clear: both;
+  margin: 2rem 0;
+  padding: clamp(1rem, 3vw, 2rem);
+  border-radius: 8px;
+}
+
+.mong-tong-feature .feature-aside {
+  background-color: #f2f0fc;
+  border-inline-start: 4px solid #6450dc;
+}
+
+.mong-tong-feature .feature-aside h3,
+.mong-tong-feature .feature-timeline h3,
+.mong-tong-feature .feature-download h3 {
+  margin-top: 0;
+}
+
+.mong-tong-feature .feature-timeline {
+  background-color: #201a39;
+  color: #fff;
+}
+
+.mong-tong-feature .feature-timeline h3 {
+  color: inherit;
+}
+
+.mong-tong-feature .feature-timeline ol {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.mong-tong-feature .feature-cards,
+.mong-tong-feature .feature-timeline ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mong-tong-feature .feature-cards li {
+  padding: 0.9rem;
+  border-radius: 4px;
+  background: #fff;
+  overflow-wrap: anywhere;
+}
+
+.mong-tong-feature .feature-timeline li {
+  border-top: 1px solid #8d7ee4;
+  padding-top: 0.6rem;
+  font-size: 0.95rem;
+}
+
+.mong-tong-feature .feature-timeline time {
+  font-weight: 700;
+}
+
+.mong-tong-feature .feature-timeline p {
+  margin-top: 0.25rem;
+}
+
+.mong-tong-feature .feature-listen,
+.mong-tong-feature blockquote {
+  margin: 1.5rem 0;
+  padding: 0.85rem 1.15rem;
+  background: #f2f0fc;
+  border-inline-start: 3px solid #6450dc;
+}
+
+.mong-tong-feature table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.mong-tong-feature th,
+.mong-tong-feature td {
+  padding: 0.65rem;
+  text-align: start;
+  vertical-align: top;
+  border-bottom: 1px solid #d7dcf0;
+}
+
+.mong-tong-feature th {
+  background: #f2f0fc;
+}
+
+.mong-tong-feature .feature-download {
+  background: #38269b;
+  color: #fff;
+}
+
+.mong-tong-feature .feature-download h3,
+.mong-tong-feature .feature-download a {
+  color: inherit;
+}
+
+.mong-tong-feature .feature-download-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.mong-tong-feature .feature-download-links a {
+  display: inline-block;
+  padding: 0.55rem 0.9rem;
+  border-radius: 4px;
+  background: #fff;
+  color: #38269b;
+  font-weight: 700;
+}
+
+.mong-tong-feature .feature-download-links a:hover {
+  background: #eeebff;
+}
+
+.mong-tong-feature .feature-closing {
+  margin: 2rem auto;
+  color: #0f1293;
+  font-size: 1.35rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.mong-tong-feature .feature-sources {
+  padding-inline-start: 1.65em;
+  color: #565260;
+  font-size: 0.95rem;
+  overflow-wrap: anywhere;
+}
+
+.mong-tong-feature .feature-sources li {
+  margin-bottom: 0.55em;
+  scroll-margin-top: 6rem;
+}
+
+.mong-tong-feature .feature-sources li:target {
+  background: #eeebff;
+}
+
+@media (min-width: 900px) {
+  .mong-tong-feature .feature-figure--right,
+  .mong-tong-feature .feature-figure--left {
+    width: min(34%, 240px);
+    margin-block: 0.4rem 1rem;
+  }
+
+  .mong-tong-feature .feature-figure--right {
+    float: right;
+    margin-left: 1.4rem;
+  }
+
+  .mong-tong-feature .feature-figure--left {
+    float: left;
+    margin-right: 1.4rem;
+  }
+
+  #content .mong-tong-feature .feature-figure--cover img {
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+    object-position: center 60%;
+  }
+}
+
+@media (max-width: 767px) {
+  #about .ui.stackable.grid > .story-feature-toc-column {
+    display: none;
+  }
+
+  .story-feature-mobile-toc {
+    display: block;
+    margin-bottom: 1.25rem;
+    color: #38269b;
+  }
+
+  .story-feature-mobile-toc summary {
+    width: fit-content;
+    padding: 0.3rem 0.75rem;
+    border-radius: 4px;
+    background: #f2f0fc;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .mong-tong-feature .feature-timeline ol {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mong-tong-feature .feature-figure--left,
+  .mong-tong-feature .feature-figure--right {
+    max-width: 260px;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 520px) {
+  .mong-tong-feature .feature-gallery,
+  .mong-tong-feature .feature-cards,
+  .mong-tong-feature .feature-timeline ol {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mong-tong-feature th,
+  .mong-tong-feature td {
+    padding: 0.4rem;
+    font-size: 0.9rem;
+  }
+}
