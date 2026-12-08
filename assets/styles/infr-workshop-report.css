@@ -1,3 +1,30 @@
+.workshop-report__columns {
+  display: grid;
+  grid-template-columns: minmax(0, clamp(12rem, 27vw, 18.75rem)) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(2rem, 5vw, 4rem);
+  margin-top: 2rem;
+}
+
+.workshop-report__sidebar .image {
+  height: auto;
+}
+
+.workshop-report__sidebar .button {
+  margin: 1rem 0 0;
+}
+
+@media (width < 768px) {
+  .workshop-report__columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .workshop-report__sidebar {
+    width: min(100%, 18.75rem);
+    justify-self: center;
+  }
+}
+
 .workshop-report h1 {
   font-size: clamp(1.75rem, 4vw, 2.5rem);
   line-height: 1.35;
@@ -23,7 +50,6 @@
   margin: 0 0 1rem;
 }
 
-.workshop-report__intro,
 .workshop-report__section {
   margin-top: 2rem;
 }
