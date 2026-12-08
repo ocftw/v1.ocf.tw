@@ -59,8 +59,8 @@
   <meta property="twitter:card" content="summary_large_image" />
 
   {% capture full_page_title -%}
-    {%- if page.title_context -%}
-      {{ og_title }}｜{{ page.title_context }}｜{{ sitename }}
+    {%- if page.title_suffix -%}
+      {{ og_title }}｜{{ page.title_suffix }}
     {%- else -%}
       {{ og_title }} | {{ sitename }}
     {%- endif -%}
