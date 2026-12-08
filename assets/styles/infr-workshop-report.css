@@ -59,7 +59,7 @@
   margin: 1rem 0 0.75rem;
 }
 
-.workshop-report h2 {
+.workshop-report__content h2 {
   font-size: clamp(1.625rem, 3vw, 1.75rem);
   line-height: 1.4;
   margin: 0 0 1.25rem;
@@ -95,6 +95,6 @@
   margin-bottom: 0;
 }
 
-.workshop-report .workshop-report__coverage {
-  margin: 0.75rem 0 0;
+.workshop-report__related {
+  margin-top: 1.25rem;
 }
