@@ -1,8 +1,6 @@
 ---
 layout: global
 css: infr-workshop-report.css
-project_header_image_opacity: 0.75
-project_header_veil_opacity: 0.25
 permalink: /p/infr/2026-workshop-report/
 og_image: /p/infr/assets/internet-freedom-poster.jpg
 og_title: 當民主斷線｜2026 公民科技戰爭推演工作坊成果報告
@@ -10,12 +8,9 @@ og_description: 2026 年 4 月，公民科技社群以台灣面臨封鎖及登�
 ---
 
 {% assign project = site.data.p.infr.project %}
-{% assign project_name = project.name %}
-{% assign project_url = '/p/infr/' %}
-{% assign project_header_image = project.header_image | default: project.og_image %}
-<div class="workshop-report__back">
-  {% include e/header.html %}
-</div>
+<nav id="hero" class="workshop-report__back ui inverted {{ project.theme_color }} basic segment marginless">
+  {% include _shared/parent.html url='/p/infr/' project=project %}
+</nav>
 
 <main class="ui container workshop-report">
   <div class="ui hidden divider"></div>

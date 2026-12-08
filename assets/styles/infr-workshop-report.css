@@ -1,24 +1,5 @@
-.workshop-report__back #hero {
-  position: relative;
-  overflow: hidden;
+#hero.workshop-report__back {
   padding-inline: 0;
-}
-
-.workshop-report__back .background {
-  position: absolute;
-  inset: 0 0 0 auto;
-  width: min(38%, 32rem);
-  height: 100%;
-  object-fit: cover;
-  pointer-events: none;
-}
-
-.workshop-report__back .veil {
-  background: #000;
-}
-
-.workshop-report__back .relative {
-  position: relative;
 }
 
 .workshop-report__back .ui.header > .icon {
