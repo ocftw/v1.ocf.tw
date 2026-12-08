@@ -1,15 +1,24 @@
 ---
 layout: global
 css: infr-workshop-report.css
+project_header_image_opacity: 0.75
+project_header_veil_opacity: 0.25
 permalink: /p/infr/2026-workshop-report/
 og_image: /p/infr/assets/internet-freedom-poster.jpg
 og_title: 當民主斷線｜2026 公民科技戰爭推演工作坊成果報告
 og_description: 2026 年 4 月，公民科技社群以台灣面臨封鎖及登陸為情境進行推演，檢視斷網下的通訊、資訊查核與民生服務。報告整理五項發現與四項政策建議，涵蓋公私協作、服務備援與網路資源分配。
 ---
 
+{% assign project = site.data.p.infr.project %}
+{% assign project_name = project.name %}
+{% assign project_url = '/p/infr/' %}
+{% assign project_header_image = project.header_image | default: project.og_image %}
+<div class="workshop-report__back">
+  {% include e/header.html %}
+</div>
+
 <main class="ui container workshop-report">
   <div class="ui hidden divider"></div>
-  <nav aria-label="上層頁面"><a href="/p/infr/">返回網路自由</a></nav>
   <header>
     <h1>{{ page.og_title }}</h1>
     <p>封鎖與登陸情境下的公民科技、資訊環境與民生服務</p>
