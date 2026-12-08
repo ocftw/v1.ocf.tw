@@ -93,3 +93,7 @@
 .workshop-report__section li p {
   margin-bottom: 0;
 }
+
+.workshop-report .workshop-report__coverage {
+  margin: 0.75rem 0 0;
+}
