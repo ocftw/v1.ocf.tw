@@ -58,16 +58,9 @@
   <meta name="twitter:image" content="{{ og_image | absolute_url }}" />
   <meta property="twitter:card" content="summary_large_image" />
 
-  {% capture full_page_title -%}
-    {%- if page.title_suffix -%}
-      {{ og_title }}｜{{ page.title_suffix }}
-    {%- else -%}
-      {{ og_title }} | {{ sitename }}
-    {%- endif -%}
-  {%- endcapture %}
-  <meta property="og:title" content="{{ full_page_title }}" />
-  <meta name="twitter:title" content="{{ full_page_title }}" />
-  <title>{{ full_page_title }}</title>
+  <meta property="og:title" content="{{ og_title }} | {{ sitename }}" />
+  <meta name="twitter:title" content="{{ og_title }} | {{ sitename }}" />
+  <title>{{ og_title }} | {{ sitename }}</title>
 
   <link rel="shortcut icon" type="image/x-icon" href="/assets/images/favicon.ico" />
 
