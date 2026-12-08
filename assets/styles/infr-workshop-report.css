@@ -6,10 +6,11 @@
 
 .workshop-report__back .background {
   position: absolute;
-  inset: 0;
-  width: 100%;
+  inset: 0 0 0 auto;
+  width: min(38%, 32rem);
   height: 100%;
   object-fit: cover;
+  pointer-events: none;
 }
 
 .workshop-report__back .veil {
