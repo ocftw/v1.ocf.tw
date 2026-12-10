@@ -1,11 +1,11 @@
 ---
 layout: story
-og_title: ✨社群小故事✨ PyCon Taiwan｜Wei：因為 OCF 存在，我們有機會一起走得更遠
+og_title: ✨社群小故事 ⑥✨ PyCon Taiwan｜Wei：因為 OCF 存在，我們有機會一起走得更遠
 og_description: "社群小故事系列文"
 og_image: /story/epaper/2026/202612news/pycontw202612/images/image1.png
 ---
 
-# ✨社群小故事✨
+# ✨社群小故事 ⑥✨
 
 ![][image1]
 
