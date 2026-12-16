@@ -1,0 +1,148 @@
+.resilience-story {
+  padding: 0 0 3rem;
+}
+
+.resilience-story .article-desc {
+  margin-bottom: 0.75rem;
+  color: #555;
+  font-size: 1.15rem;
+  line-height: 1.7;
+}
+
+.resilience-story .article-meta {
+  margin-bottom: 2rem;
+  color: #777;
+  font-size: 0.9rem;
+}
+
+.resilience-story .article-toc {
+  margin: 0 0 2.25rem;
+  padding: 1.25rem 1.4rem;
+  border: 1px solid rgba(34, 36, 38, 0.15);
+  border-radius: 0.75rem;
+  background: #fafafa;
+}
+
+.resilience-story .article-toc-title {
+  margin: 0 0 0.7rem;
+  font-weight: 700;
+}
+
+.resilience-story .article-toc-list {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding-left: 1.35rem;
+}
+
+.resilience-story .article-toc-list ol {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 0.4rem;
+  padding-left: 1.25rem;
+}
+
+.resilience-story .prose {
+  color: #333;
+  font-size: 1.05rem;
+  line-height: 1.9;
+  overflow-x: auto;
+}
+
+.resilience-story .prose h2,
+.resilience-story .prose h3,
+.resilience-story .prose h4 {
+  scroll-margin-top: 5rem;
+}
+
+.resilience-story .prose h2 {
+  margin: 2em 0 0.7em;
+  font-size: 1.55rem;
+}
+
+.resilience-story .prose h3 {
+  margin: 1.7em 0 0.6em;
+  font-size: 1.25rem;
+}
+
+.resilience-story .prose h4 {
+  margin: 1.5em 0 0.5em;
+  font-size: 1.1rem;
+}
+
+.resilience-story .prose p,
+.resilience-story .prose ul,
+.resilience-story .prose ol {
+  margin-bottom: 1.1em;
+}
+
+.resilience-story .prose blockquote {
+  margin: 1.5em 0;
+  padding: 0.25rem 0 0.25rem 1rem;
+  border-left: 3px solid #6450dc;
+  color: #555;
+}
+
+.resilience-story .prose table {
+  width: 100%;
+  min-width: 35rem;
+  margin: 1.2em 0 1.6em;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.resilience-story .prose th,
+.resilience-story .prose td {
+  padding: 0.6rem 0.7rem;
+  border: 1px solid rgba(34, 36, 38, 0.18);
+  text-align: left;
+  vertical-align: top;
+}
+
+.resilience-story .prose th {
+  background: #f5f5f5;
+}
+
+.resilience-story .prose .article-notes {
+  padding-left: 1.7rem;
+  color: #555;
+  font-size: 0.88rem;
+  line-height: 1.7;
+}
+
+.resilience-story .flourish-embed {
+  margin: 1.4em 0 1.8em;
+}
+
+.resilience-story .flourish-embed iframe {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-radius: 0.5rem;
+}
+
+.resilience-story .flourish-chart iframe {
+  height: min(35rem, 70vh);
+}
+
+.resilience-story .flourish-table iframe {
+  height: min(45rem, 78vh);
+}
+
+.resilience-story .resilience-project-link {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(34, 36, 38, 0.15);
+  font-weight: 700;
+}
+
+@media only screen and (max-width: 767px) {
+  .resilience-story .article-toc {
+    padding: 1rem;
+  }
+
+  .resilience-story .prose {
+    font-size: 1rem;
+  }
+}
