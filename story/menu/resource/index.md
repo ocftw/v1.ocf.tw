@@ -259,6 +259,14 @@ og_image:
 
 <h2 class="section-title">網路自由</h2>
 <div class="card-grid">
+    <a href="https://resilience.ocf.tw/" class="resource-card">
+        <div class="resource-card__visual resource-card__visual--title" aria-hidden="true"><strong class="resource-card__visual-title">海纜韌性入口網</strong></div>
+        <div class="resource-card__body"><h3>海纜韌性入口網</h3><p>認識海纜風險、數位服務韌性與離線準備。</p><span class="resource-card__actions"><span class="resource-card__button">前往網站</span></span></div>
+    </a>
+    <a href="https://srtt.ocf.tw/" class="resource-card">
+        <div class="resource-card__visual resource-card__visual--title" aria-hidden="true"><strong class="resource-card__visual-title">數位服務韌性檢測工具（SRTT）</strong></div>
+        <div class="resource-card__body"><h3>數位服務韌性檢測工具（SRTT）</h3><p>查看 App 與網站連線經過的國家，辨識境外服務依賴。</p><span class="resource-card__actions"><span class="resource-card__button">開始檢測</span></span></div>
+    </a>
     <a href="https://resilience.ocf.tw/web/report/" class="resource-card">
         <div class="resource-card__visual resource-card__visual--title" aria-hidden="true"><strong class="resource-card__visual-title">網路韌性檢測報告</strong></div>
         <div class="resource-card__body"><h3>網路韌性檢測報告</h3><p>海纜斷光會怎樣？認識台灣的國際網路中斷風險。</p><span class="resource-card__actions"><span class="resource-card__button">查看報告</span></span></div>
