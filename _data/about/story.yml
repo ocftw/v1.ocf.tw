@@ -1,3 +1,28 @@
+- title: "從馬祖斷訊、灰色地帶攻擊到網路降速演習，臺灣準備好了嗎？"
+  slug: 01-taiwan-seacable
+  date: 2026-09-08
+  category: "數位人權與網路自由"
+
+- title: "海纜受損後，哪些手機服務可能失效？"
+  slug: 02-apps-when-cables-break
+  date: 2026-09-08
+  category: "數位人權與網路自由"
+
+- title: "如果沒有網路：他們的「離線生活」"
+  slug: 03-prepare-offline
+  date: 2026-09-08
+  category: "數位人權與網路自由"
+
+- title: "民間海纜觀測說明書"
+  slug: 06-community-cable-monitoring
+  date: 2026-09-12
+  category: "數位人權與網路自由"
+
+- title: "怎麼測試 App 韌性？"
+  slug: 05-how-apps-were-tested
+  date: 2026-07-30
+  category: "數位人權與網路自由"
+
 - title: "✨社群小故事 ⑦✨ PyCon Taiwan｜Connie：讓下一個卡關的社群，不必獨自摸索。"
   slug: epaper/2026/202612news/pycontwconnie202612/
   date: 2026-12-10
@@ -68,30 +93,10 @@
   date: 2026-09-13
   category: "開放原始碼與開源治理"
 
-- title: "民間海纜觀測說明書"
-  slug: 06-community-cable-monitoring
-  date: 2026-09-12
-  category: "數位人權與網路自由"
-
 - title: "【開源治理系列 07】AI 時代的企業開源備忘錄：亞洲協作趨勢、歐盟供應鏈規範到 17 年實戰"
   slug: ospos-7-enterprise-open-source-memo-2026
   date: 2026-09-10
   category: "開放原始碼與開源治理"
-
-- title: "從馬祖斷訊、灰色地帶攻擊到網路降速演習，臺灣準備好了嗎？"
-  slug: 01-taiwan-seacable
-  date: 2026-09-08
-  category: "數位人權與網路自由"
-
-- title: "海纜受損後，哪些手機服務可能失效？"
-  slug: 02-apps-when-cables-break
-  date: 2026-09-08
-  category: "數位人權與網路自由"
-
-- title: "如果沒有網路：他們的「離線生活」"
-  slug: 03-prepare-offline
-  date: 2026-09-08
-  category: "數位人權與網路自由"
 
 - title: "和 OCF 一起參與 COSCUP 2026！"
   slug: epaper/2026/202608news/ocf-in-coscup/
@@ -100,11 +105,6 @@
 
 - title: "【2026 OCF 數位安全論壇－活動紀錄】數位木馬兵臨城下——面對數位攻擊，公民社會如何培養信任與韌性？"
   slug: digital-security-forum-2026
-  date: 2026-07-30
-  category: "數位人權與網路自由"
-
-- title: "怎麼測試 App 韌性？"
-  slug: 05-how-apps-were-tested
   date: 2026-07-30
   category: "數位人權與網路自由"
 
