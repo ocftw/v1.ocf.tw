@@ -386,6 +386,36 @@
   margin-top: auto;
 }
 
+.fundraising-ama-card--mystery {
+  align-items: center;
+  justify-content: center;
+  min-height: 460px;
+  border-top-color: #97f51f;
+  text-align: center;
+  background: linear-gradient(160deg, #fff 35%, #f3eaff 100%);
+}
+
+.fundraising-mystery-portrait {
+  width: min(220px, 70%);
+  margin: 0 auto 22px;
+}
+
+.fundraising-mystery-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.fundraising-ama-card--mystery h4 {
+  margin-bottom: 10px;
+}
+
+.fundraising-ama-card--mystery p {
+  margin: 0;
+  color: #5f526e;
+  font-weight: 700;
+}
+
 .fundraising-section--faq {
   background: #f6efff;
 }
