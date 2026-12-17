@@ -400,6 +400,7 @@
 }
 
 .fundraising-mystery-portrait {
+  position: relative;
   width: min(220px, 70%);
   margin: 0 auto 22px;
 }
@@ -408,6 +409,19 @@
   display: block;
   width: 100%;
   height: auto;
+}
+
+.fundraising-mystery-portrait--question::after {
+  position: absolute;
+  top: 43%;
+  left: 50%;
+  content: "?";
+  color: #fff;
+  font-family: Arial, sans-serif;
+  font-size: 7rem;
+  font-weight: 900;
+  line-height: 1;
+  transform: translate(-50%, -50%);
 }
 
 .fundraising-ama-card--mystery h4 {
