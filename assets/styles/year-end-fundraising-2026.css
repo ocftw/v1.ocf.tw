@@ -346,10 +346,6 @@
   box-shadow: 0 14px 34px rgba(43, 18, 85, .08);
 }
 
-.fundraising-ama-card:last-child {
-  grid-column: 1 / -1;
-}
-
 .fundraising-ama-card h4 {
   margin: 0 0 22px;
   color: var(--fund-purple-dark);
@@ -532,9 +528,7 @@
     margin-top: 56px;
   }
 
-  .fundraising-ama-card,
-  .fundraising-ama-card:last-child {
-    grid-column: auto;
+  .fundraising-ama-card {
     padding: 28px 24px;
   }
 
