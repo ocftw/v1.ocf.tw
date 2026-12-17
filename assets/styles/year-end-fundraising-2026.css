@@ -186,6 +186,10 @@
   margin-top: auto;
 }
 
+.fundraising-card .fundraising-button + .fundraising-button {
+  margin-top: 12px;
+}
+
 .fundraising-product {
   display: grid;
   grid-template-columns: minmax(300px, .9fr) minmax(0, 1.1fr);
