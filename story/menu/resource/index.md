@@ -25,34 +25,43 @@ og_image:
 
 .card-grid {
     display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 40px;
+    flex-direction: column;
+    gap: 18px;
     margin: 30px 0 40px;
 }
 
 .resource-card {
-    width: 300px;
-    max-width: 100%;
-    text-align: center;
+    width: 100%;
+    min-width: 0;
+    padding: 16px;
+    box-sizing: border-box;
+    text-align: left;
     color: inherit;
-    transition: transform 0.3s ease;
+    background: #fff;
+    border: 1px solid #e5e2ee;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(44, 34, 86, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
+    align-items: center;
+    gap: 22px;
 }
 
 .resource-card:hover {
-    transform: translateY(-10px);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(44, 34, 86, 0.12);
 }
 
 .resource-card__visual {
+    flex: 0 0 150px;
     position: relative;
+    width: 150px;
     aspect-ratio: 1 / 1;
     overflow: hidden;
     background: linear-gradient(135deg, #5a4b9b, #8171c2);
-    border-radius: 12px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-    margin-bottom: 15px;
+    border-radius: 8px;
+    margin: 0;
 }
 
 .resource-card__visual img {
@@ -74,14 +83,15 @@ og_image:
 .resource-card__visual--title {
     display: grid;
     place-items: center;
-    padding: 48px 32px 28px;
+    padding: 20px 16px;
+    box-sizing: border-box;
     text-align: center;
 }
 
 .resource-card__visual-title {
     max-width: 90%;
     color: #fff;
-    font-size: clamp(1.35rem, 2.4vw, 2rem);
+    font-size: 1.15rem;
     font-weight: 800;
     line-height: 1.35;
     text-shadow: 0 2px 10px rgba(44, 34, 86, 0.28);
@@ -91,6 +101,8 @@ og_image:
     display: flex;
     flex: 1;
     flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
 }
 
 .resource-card h3 {
@@ -108,7 +120,7 @@ og_image:
 }
 
 .resource-card__actions {
-    margin-top: auto;
+    margin-top: 4px;
 }
 
 .resource-card__button {
@@ -130,13 +142,23 @@ og_image:
 
 @media (max-width: 700px) {
     .resource-container { padding-inline: 14px; }
-    .card-grid { gap: 2rem; }
+    .card-grid { gap: 12px; }
     .resource-card {
         width: 100%;
-        max-width: 300px;
-        margin: 0 auto;
-        box-sizing: border-box;
+        padding: 12px;
+        gap: 14px;
+        align-items: flex-start;
     }
+    .resource-card__visual {
+        flex-basis: 96px;
+        width: 96px;
+    }
+    .resource-card__visual-title {
+        font-size: 0.82rem;
+        line-height: 1.3;
+    }
+    .resource-card h3 { font-size: 1.05rem; }
+    .resource-card p { font-size: 0.9rem; }
     .section-title { font-size: 1.5em; }
 }
 
