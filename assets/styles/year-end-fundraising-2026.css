@@ -263,6 +263,133 @@
   font-size: .94rem;
 }
 
+.fundraising-section--thanks {
+  background: #fff8ff;
+}
+
+.fundraising-thanks-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.fundraising-thanks-figure {
+  margin: 0;
+}
+
+.fundraising-thanks-figure a {
+  display: block;
+  overflow: hidden;
+  border: 1px solid rgba(76, 35, 142, .14);
+  border-radius: 20px;
+  box-shadow: 0 16px 42px rgba(43, 18, 85, .12);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.fundraising-thanks-figure a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 48px rgba(43, 18, 85, .18);
+}
+
+.fundraising-thanks-figure a:focus-visible {
+  outline: 3px solid var(--fund-pink);
+  outline-offset: 4px;
+}
+
+.fundraising-thanks-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.fundraising-thanks-figure figcaption {
+  margin-top: 14px;
+  color: #5f526e;
+  font-size: .94rem;
+}
+
+.fundraising-ama {
+  margin-top: 72px;
+  scroll-margin-top: 32px;
+}
+
+.fundraising-ama__heading {
+  max-width: 760px;
+  margin-bottom: 32px;
+}
+
+.fundraising-ama__heading h3 {
+  margin: 0 0 16px;
+  color: var(--fund-purple-dark);
+  font-size: clamp(1.7rem, 3vw, 2.35rem);
+  line-height: 1.3;
+}
+
+.fundraising-ama__heading p:last-child {
+  margin: 0;
+}
+
+.fundraising-ama__cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.fundraising-ama-card {
+  display: flex;
+  flex-direction: column;
+  padding: 32px;
+  border: 1px solid rgba(76, 35, 142, .15);
+  border-top: 7px solid var(--fund-purple);
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 14px 34px rgba(43, 18, 85, .08);
+}
+
+.fundraising-ama-card:last-child {
+  grid-column: 1 / -1;
+}
+
+.fundraising-ama-card h4 {
+  margin: 0 0 22px;
+  color: var(--fund-purple-dark);
+  font-size: 1.6rem;
+  line-height: 1.35;
+}
+
+.fundraising-ama-card dl {
+  margin: 0 0 28px;
+}
+
+.fundraising-ama-card dl > div + div {
+  margin-top: 18px;
+}
+
+.fundraising-ama-card dt {
+  color: var(--fund-pink);
+  font-size: .88rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+
+.fundraising-ama-card dd {
+  margin: 4px 0 0;
+}
+
+.fundraising-ama-card ul {
+  margin: 8px 0 0;
+  padding-left: 1.25em;
+}
+
+.fundraising-ama-card li + li {
+  margin-top: 6px;
+}
+
+.fundraising-ama-card .fundraising-button {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
 .fundraising-section--faq {
   background: #f6efff;
 }
@@ -361,7 +488,9 @@
 
   .fundraising-cards,
   .fundraising-product,
-  .fundraising-gift {
+  .fundraising-gift,
+  .fundraising-thanks-gallery,
+  .fundraising-ama__cards {
     grid-template-columns: 1fr;
   }
 
@@ -399,6 +528,16 @@
     border-left: 0;
   }
 
+  .fundraising-ama {
+    margin-top: 56px;
+  }
+
+  .fundraising-ama-card,
+  .fundraising-ama-card:last-child {
+    grid-column: auto;
+    padding: 28px 24px;
+  }
+
   .fundraising-faq__answer {
     padding-right: 0;
   }
@@ -406,7 +545,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .fundraising-button {
+  .fundraising-button,
+  .fundraising-thanks-figure a {
     transition: none;
   }
 }
