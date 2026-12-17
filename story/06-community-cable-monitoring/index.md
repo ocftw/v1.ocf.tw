@@ -6,7 +6,6 @@ og_image: /story/06-community-cable-monitoring/images/06-cover.png
 publish_date: 2026-09-12
 author: 湯家碩
 section: 數位人權與網路自由
-toc: false
 css: story-resilience.css
 ---
 
@@ -14,22 +13,6 @@ css: story-resilience.css
       <h1>民間海纜觀測說明書</h1>
       <p class="article-desc">給公民社群的海纜觀測入門指引</p>
       <p class="article-meta">2026年9月12日</p>
-      <nav class="article-toc" aria-label="文章目錄">
-        <p class="article-toc-title">目錄</p>
-        <ol class="article-toc-list">
-          <li><a href="#引言民間海纜觀測是否可行">引言：民間海纜觀測是否可行？</a></li>
-          <li><a href="#民間海纜觀測所需資料與限制">民間海纜觀測所需資料與限制</a></li>
-          <li><a href="#民間海纜觀測方法與資料來源">民間海纜觀測方法與資料來源</a>
-            <ol>
-              <li><a href="#建立國家周邊海纜現況資料">建立國家周邊海纜現況資料</a></li>
-              <li><a href="#海纜連線狀態觀測資料與方法">海纜連線狀態觀測資料與方法</a></li>
-              <li><a href="#尋找技術夥伴與服務業者">尋找技術夥伴與服務業者</a></li>
-            </ol>
-          </li>
-          <li><a href="#結語">結語</a></li>
-          <li><a href="#註釋">註釋</a></li>
-        </ol>
-      </nav>
       <div class="prose">
         <p><em>文／湯家碩</em></p>
 <h2 id="引言民間海纜觀測是否可行">引言：民間海纜觀測是否可行？</h2>

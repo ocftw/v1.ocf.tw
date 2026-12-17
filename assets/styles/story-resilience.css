@@ -15,33 +15,6 @@
   font-size: 0.9rem;
 }
 
-.resilience-story .article-toc {
-  margin: 0 0 2.25rem;
-  padding: 1.25rem 1.4rem;
-  border: 1px solid rgba(34, 36, 38, 0.15);
-  border-radius: 0.75rem;
-  background: #fafafa;
-}
-
-.resilience-story .article-toc-title {
-  margin: 0 0 0.7rem;
-  font-weight: 700;
-}
-
-.resilience-story .article-toc-list {
-  display: grid;
-  gap: 0.5rem;
-  margin: 0;
-  padding-left: 1.35rem;
-}
-
-.resilience-story .article-toc-list ol {
-  display: grid;
-  gap: 0.35rem;
-  margin-top: 0.4rem;
-  padding-left: 1.25rem;
-}
-
 .resilience-story .prose {
   color: #333;
   font-size: 1.05rem;
@@ -138,10 +111,6 @@
 }
 
 @media only screen and (max-width: 767px) {
-  .resilience-story .article-toc {
-    padding: 1rem;
-  }
-
   .resilience-story .prose {
     font-size: 1rem;
   }

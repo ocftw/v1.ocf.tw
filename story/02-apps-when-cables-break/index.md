@@ -6,7 +6,6 @@ og_image: /story/02-apps-when-cables-break/images/02-image1.png
 publish_date: 2026-09-08
 author: 李又如
 section: 數位人權與網路自由
-toc: false
 css: story-resilience.css
 ---
 
@@ -14,15 +13,6 @@ css: story-resilience.css
       <h1>海纜受損後，哪些手機服務可能失效？</h1>
       <p class="article-desc">一支 App 不是單一系統：資料、地圖、通知、付款可能分屬不同服務。境外連線受損時，App 開得起來，不代表報案、查詢、訂票或付款一定做得完。</p>
       <p class="article-meta">2026年9月8日</p>
-      <nav class="article-toc" aria-label="文章目錄">
-        <p class="article-toc-title">目錄</p>
-        <ol class="article-toc-list">
-          <li><a href="#海纜受損的話可能會出現的服務斷點">海纜受損的話可能會出現的服務斷點</a></li>
-          <li><a href="#網頁與-APP-境外連線檢測">網頁與 APP 境外連線檢測</a></li>
-          <li><a href="#實測-SRTT-模擬緊急情境資訊查詢">實測 SRTT 模擬緊急情境資訊查詢</a></li>
-          <li><a href="#當通訊受損">當通訊受損</a></li>
-        </ol>
-      </nav>
       <div class="prose">
         <p><em>文／李又如</em></p>
 <p>8 月 13 日下午 2 點半，民眾手機仍顯示行動網路訊號，但感受到的服務卻大不相同。<a href="https://news.pts.org.tw/article/822276">公視記者</a>在台北車站實測下載速度只有 0.04，也採訪到民眾說「Line 打電話到一半突然沒有聲音」、「Youtube 卡卡的，連廣告都跑不太出來」。</p>

@@ -6,7 +6,6 @@ og_image: /story/05-how-apps-were-tested/images/05-what.png
 publish_date: 2026-07-30
 author: 周詳
 section: 數位人權與網路自由
-toc: false
 css: story-resilience.css
 ---
 
@@ -14,17 +13,6 @@ css: story-resilience.css
       <h1>怎麼測試 App 韌性？</h1>
       <p class="article-desc">我們怎麼測試十一款 App：用 SRTT 看 DNS 與連線國家，必要時再用 Stream 看 API 欄位。</p>
       <p class="article-meta">2026年7月30日</p>
-      <nav class="article-toc" aria-label="文章目錄">
-        <p class="article-toc-title">目錄</p>
-        <ol class="article-toc-list">
-          <li><a href="#SRTT-是什麼">SRTT 是什麼</a></li>
-          <li><a href="#App-出門前會先問-DNS">App 出門前會先問 DNS</a></li>
-          <li><a href="#操作就四步">操作就四步</a></li>
-          <li><a href="#用-ping-修正國家小於-15-毫秒視為台灣">用 ping 修正國家：小於 15 毫秒視為台灣</a></li>
-          <li><a href="#想看-API-內容iOS-上的-Stream">想看 API 內容：iOS 上的 Stream</a></li>
-          <li><a href="#SRTT-不是什麼">SRTT 不是什麼</a></li>
-        </ol>
-      </nav>
       <div class="prose">
         <p><em>文／周詳</em></p>
 <p>方法寫在開放文化基金會的簡報裡：<a href="https://docs.google.com/presentation/d/1Pj9pSy5K9w1ehX5dsC7cOoDFwmkwbCS2cEdn2K981sc/edit?usp=sharing">《數位服務韌性檢測工具（SRTT）by OCF》</a>（g0v Summit 2026.05.24，講者周詳）。工具網站是 <a href="https://srtt.ocf.tw/">srtt.ocf.tw</a>。這次測十一款 App，就是照這份簡報，用 DNS 把連線位置與境外流量畫出來；需要看 API 欄位時，再在 iOS 上用 Stream 拆 HTTPS。</p>

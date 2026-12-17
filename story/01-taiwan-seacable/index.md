@@ -6,7 +6,6 @@ og_image: /p/resilience/cover.png
 publish_date: 2026-09-08
 author: 李又如
 section: 數位人權與網路自由
-toc: false
 css: story-resilience.css
 ---
 
@@ -14,15 +13,6 @@ css: story-resilience.css
       <h1>從馬祖斷訊、灰色地帶攻擊到網路降速演習，臺灣準備好了嗎？</h1>
       <p class="article-desc">2023 年冬天馬祖兩條對外海纜同時中斷；三年後，臺灣政府把類似情境搬進防空演習。當頻寬不足、行動網路可能被分級限流，臺灣準備好了嗎？</p>
       <p class="article-meta">2026年9月8日</p>
-      <nav class="article-toc" aria-label="文章目錄">
-        <p class="article-toc-title">目錄</p>
-        <ol class="article-toc-list">
-          <li><a href="#過去斷纜實際經驗馬祖發生什麼事">過去斷纜實際經驗：馬祖發生什麼事？</a></li>
-          <li><a href="#多數是意外惡意卻難以證明">多數是意外，惡意卻難以證明</a></li>
-          <li><a href="#原因未明人們已經有答案">原因未明，人們已經有答案</a></li>
-          <li><a href="#不是只有全斷才需要準備">不是只有「全斷」才需要準備</a></li>
-        </ol>
-      </nav>
       <div class="prose">
         <p><em>文／李又如</em></p>
 <p>2023 年的冬天，馬祖居民到中華電信門口排排坐下，那裡是島上少數收得到較穩定網路訊號的地方，有人滑手機到深夜才離開。兩條對外海纜同時中斷後，平常幾秒鐘完成的通訊，變成了一場漫長等待。3 年後，臺灣政府首度把類似情境搬進防空演習：當海纜或通訊設施受損、頻寬不足，行動網路可能被分級限流，只留下語音和簡訊。到時候，臺灣準備好了嗎？</p>

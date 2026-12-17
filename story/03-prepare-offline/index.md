@@ -6,7 +6,6 @@ og_image: /story/03-prepare-offline/images/03-image1.jpg
 publish_date: 2026-09-08
 author: 李又如
 section: 數位人權與網路自由
-toc: false
 css: story-resilience.css
 ---
 
@@ -14,16 +13,6 @@ css: story-resilience.css
       <h1>如果沒有網路：他們的「離線生活」</h1>
       <p class="article-desc">面對海纜可能斷裂的風險，我們訪問各行各業的人如何思考網路韌性，以及沒有網路時，他們會準備什麼。</p>
       <p class="article-meta">2026年9月8日</p>
-      <nav class="article-toc" aria-label="文章目錄">
-        <p class="article-toc-title">目錄</p>
-        <ol class="article-toc-list">
-          <li><a href="#李梅君中研院副研究員CRC-Lab-創辦人海纜議題研究者">李梅君，中研院副研究員，CRC Lab 創辦人、海纜議題研究者</a></li>
-          <li><a href="#施佩吟馬祖西尾半島物產店創辦人">施佩吟，馬祖西尾半島物產店創辦人</a></li>
-          <li><a href="#荊輔翔Meshtastic-社群參與者">荊輔翔，Meshtastic 社群參與者</a></li>
-          <li><a href="#Samanth-Subramanian波浪下的數位命脈作者">Samanth Subramanian，《波浪下的數位命脈》作者</a></li>
-          <li><a href="#唐若凌東京大學及中國戰略風險研究所研究員海纜安全與地緣政治風險研究者">唐若凌，東京大學及中國戰略風險研究所研究員，海纜安全與地緣政治風險研究者</a></li>
-        </ol>
-      </nav>
       <div class="prose">
         <p><em>文／李又如</em></p>
 <p>面對海纜可能斷裂的風險，我們訪問各行各業的人如何思考網路韌性，及沒有網路的狀況下，他們會準備什麼？</p>
