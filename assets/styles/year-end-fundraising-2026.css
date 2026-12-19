@@ -410,10 +410,17 @@
   height: auto;
 }
 
-.fundraising-mystery-portrait--photo {
+.fundraising-profile-photo {
   overflow: hidden;
-  width: min(420px, 100%);
+  width: 100%;
+  margin-bottom: 22px;
   border-radius: 14px;
+}
+
+.fundraising-profile-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .fundraising-ama-card--mystery h4 {
