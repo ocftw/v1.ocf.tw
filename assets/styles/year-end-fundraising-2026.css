@@ -410,19 +410,6 @@
   height: auto;
 }
 
-.fundraising-profile-photo {
-  overflow: hidden;
-  width: 100%;
-  margin-bottom: 22px;
-  border-radius: 14px;
-}
-
-.fundraising-profile-photo img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
 .fundraising-ama-card--mystery h4 {
   margin-bottom: 10px;
 }
