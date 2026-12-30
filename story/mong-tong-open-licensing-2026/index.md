@@ -121,7 +121,7 @@ P-VINE 的前身 Blues Interactions 1975 年成立於東京，隔年開始以 P-
 
 這次合作，始於 P-VINE 注意到這張專輯。日方隨即聯繫 Mong Tong 團隊，三方一起敲定發行細節。《明日音》原本只在台灣的唱片行販售；透過 P-VINE 的通路，這張公眾授權專輯得以走進日本與全球的唱片市場。
 
-事實上，這並非 Mong Tong 第一次走向國際。他們的首張專輯《秘神》（2020），便是由幾何學模樣（Kikagaku Moyo）成員主持的廠牌 Guruguru Brain 發行；2026 年 8 月 16 日，Mong Tong x XTRUX 登上紐約中央公園 Taiwanese Waves 十週年舞台，日本刊物《CENTURY BOYS》也特地前往專訪。談到海外演出，洪御形容，他們像在做一種「翻譯」：透過音樂，讓海外觀眾理解台灣文化，真正認識台灣人<sup><a href="#source-11" aria-label="資料來源 11">11</a></sup>。如今透過日本版，這些取自台灣日常的聲音，得以傳進更多海外聽眾的耳裡。
+事實上，這並非 Mong Tong 第一次走向國際。他們的首張專輯《秘神》（2020），便是由幾何學模樣（Kikagaku Moyo）成員主持的廠牌 Guruguru Brain 發行；2026 年 8 月 16 日，Mong Tong x XTRUX 登上紐約中央公園 Taiwanese Waves 十週年舞台。談到海外演出，洪御形容，他們像在做一種「翻譯」：透過音樂，讓海外觀眾理解台灣文化，真正認識台灣人<sup><a href="#source-11" aria-label="資料來源 11">11</a></sup>。如今透過日本版，這些取自台灣日常的聲音，得以傳進更多海外聽眾的耳裡。
 
 日本版也把這張專輯的來歷一起帶了出去。在內頁的十題日文訪談裡，兩兄弟細數自己的創作養分，也談到這次與 OCF 的合作；幾何學模樣的 Popal Daoud Akira 則在側標上寫道，Mong Tong 編織的夢始於異鄉風景，最後會融進聽者自己的「原風景」<sup><a href="#source-12" aria-label="資料來源 12">12</a></sup>。
 
